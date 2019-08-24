@@ -12,4 +12,5 @@ Game created to a project class.![Image Gif](https://user-images.githubuserconte
 
 # Project Slide
 
-[https://github.com/antonioChristofoletti/Game_CubeOfSpace3000_high_school_project/files/3537491/Slide.-.Cube.of.Space.3.000.pptx](Project Slide)
+[Project Slide](https://github.com/antonioChristofoletti/Game_CubeOfSpace3000_high_school_project/files/3537491/Slide.-.Cube.of.Space.3.000.pptx)
+
