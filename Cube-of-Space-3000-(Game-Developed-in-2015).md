@@ -4,7 +4,9 @@ Project developed by me and my friends during the High School. Certainly isn't s
 
 I programmed the game by myself and my friends took care of the others contents like: the concept art, musics and gameplay.
 
-# Game Gif (There are soundtracks too from the game Megaman X4 and Megaman X5)
+# Game Gif
+
+There are soundtracks too from the game Megaman X4 and Megaman X5
 
 Game created to a project class.![Image Gif](https://user-images.githubusercontent.com/31052642/63641610-7eb22700-c687-11e9-9bd3-fb3d5b95e5af.gif)
 
