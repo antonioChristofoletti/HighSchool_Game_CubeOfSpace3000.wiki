@@ -3,3 +3,4 @@ Project developed by me and my friends during the High School. Certainly isn't s
 I programmed the game by myself and my friends took care of the others contents like: the concept art, musics and gameplay.
 
 Game created to a project class.
+
