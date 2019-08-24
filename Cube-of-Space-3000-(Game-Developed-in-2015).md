@@ -1,3 +1,5 @@
-Project developed by me and my friends during High School. Certainly isn't so well done how I would like currently. Actually we didn't have the knowlodge do create a better game, but with our limit skills we created the best product that we could and I am proud about the result. I need to thank my dear friends, Hugo César Peressin, Giovani dos Santos e VInicius Gabriel de Camargo by participated with me in this project in 2015.
+Project developed by me and my friends during the High School. Certainly isn't so well done how I would like currently. Actually we didn't have the knowlodge to create a better game, but with our limit skills we created the best product that we could and I am proud about the result. I need to thank my dear friends, Hugo César Peressin, Giovani dos Santos e VInicius Gabriel de Camargo by participated with me in this project in 2015.
 
 I programmed the game by myself and my friends took care of the others contents like: the concept art, musics and gameplay.
+
+Game created to a project class.
